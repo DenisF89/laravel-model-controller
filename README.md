@@ -19,6 +19,6 @@ Bonus
 Inventare una grafica a piacere per il sito e realizzarne il layout, aggiungendo lo stile con SASS.
 
 
-![alt text](assets/screen-home.jpg)
+![alt text](assets/screen_home.jpg)
 ![alt text](assets/screen_search.jpg)
 
