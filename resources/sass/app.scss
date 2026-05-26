@@ -1,0 +1,18 @@
+// Bootstrap only (styles via Bootstrap utilities/components)
+@import 'bootstrap/scss/bootstrap';
+
+body{
+    background-color: #f8f9fa;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+main{
+    flex-grow: 1;
+}
+footer{
+    background-color: #343a40;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+}
