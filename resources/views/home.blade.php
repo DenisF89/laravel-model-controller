@@ -25,9 +25,17 @@
                     <tbody>
                         @foreach($movies as $movie)                                                 {{-- creo una riga per ogni film --}}
                             <tr>
-                                @foreach($columns as $col)
-                                    <td>{{ $movie[$col] }}</td>                                     {{-- Accesso dinamico alla proprietà del film usando il nome della colonna --}}
-                                @endforeach
+                                <x-movie
+                                    :movie="$movie"
+                                    :columns="$columns"
+                                />
+
+
+                                                        {{-- componente card, con passaggio dei dati tramite attributi --}}
+
+                                    {{-- :index="$loop->index" --}}       {{-- $loop è una variabile globale del ciclo, qui restituisce l'indice dell'elemento corrente passandolo al componente card--}}
+
+
                             </tr>
                         @endforeach
                     </tbody>
